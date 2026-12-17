@@ -1,3 +1,4 @@
+![Shawn Sabet — Business & Digital Solutions Architect](./banner.png)
 
 # Shawn Sabet
 
