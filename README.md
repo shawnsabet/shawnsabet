@@ -1,4 +1,4 @@
-![Shawn Sabet — Business & Digital Solutions Architect](./banner.png)
+![Shawn Sabet — Business & Digital Solutions Architect](./github_banner.png)
 
 # Shawn Sabet
 
