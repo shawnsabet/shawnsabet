@@ -12,11 +12,11 @@ AI Integration · Software Development · Business Automation · Digital Transfo
 
 ## About Me
 
-I am a multidisciplinary technology professional combining software development, business systems architecture, AI integration, digital strategy and creative technology.
+As a Business & Digital Solutions Architect, I combine software development, AI integration, business systems architecture and digital strategy to design practical, scalable and user-focused technology solutions.
 
-I design and develop practical digital solutions that connect business requirements with modern technologies, intelligent automation and user-focused experiences.
+My work focuses on translating complex business requirements into intelligent digital systems that streamline operations, improve productivity and support digital transformation.
 
-My professional background also includes extensive experience in printing, packaging, production management, e-commerce, IT support and business operations, enabling me to approach technology projects from both technical and operational perspectives.
+With extensive professional experience spanning printing, packaging, production management, e-commerce, IT support and business operations, I bring both technical expertise and operational insight to the design and development of business solutions.
 
 ## Areas of Expertise
 
